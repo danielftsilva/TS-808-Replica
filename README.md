@@ -133,5 +133,3 @@ The modifications were inspired by well-known guitar pedal modders and adapted t
 - Magnifying glass (optional)
 
 - Close-in bright light (desk lamp)
-
-*Credits to [General Guitar Gadgets](https://generalguitargadgets.com/effects-projects/distortion/tube-screamer/).*
